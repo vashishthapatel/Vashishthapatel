@@ -1,136 +1,83 @@
+# Hi, I'm Vashishtha Patel 👋
 
-<p align="center">
-  <!-- Animated Header Banner -->
+### Software Engineer | Computer Engineer
 
-<p align="center">
-  <img 
-    src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:0F172A,25:1E293B,50:0EA5E9,75:16A34A,100:22C55E&text=Vashishtha%20Patel&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Engineer%20|%20Java%20Developer%20"
-    alt="header"
-  />
-</p>
+I enjoy building software, solving real-world problems, and exploring technologies that turn ideas into practical solutions.
 
-<!-- Typing Animation -->
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&duration=3000&pause=1000&color=22C55E&center=true&vCenter=true&width=800&lines=Java+Developer;Spring+Boot+Learner;Backend+Developer;Always+Building+Cool+Projects" />
-</p>
-
-<!-- Social Badges -->
-
-<p align="center">
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-
-  <a href="mailto:YOUR_EMAIL@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
-
-
-
-
-<h1 align="center">Hi there 👋 I'm Vashishtha Patel</h1>
-
-<h3 align="center">
-Computer Engineer | Java Developer 🚀
-</h3>
+- 🎓 Computer Engineering Graduate
+- 💻 Interested in Software Engineering and Full Stack Development
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 🚀 Building projects and continuously improving my skills
+- 🌱 Always learning, experimenting, and creating.
 
 ---
 
-# 💫 About Me
+### Connect With Me
 
-Computer Engineer | Java Developer  
-
-I'm passionate about backend development and solving real-world problems using Java.
-
-- 🌱 Currently learning **Spring Boot & Advanced Java**
-- 💻 Passionate about **Full Stack Development**
-- 📚 Exploring **React, Hibernate, MySQL**
-- ⚡ Love building real-world projects
- 
-
-🚀 Goals  
-- Become a job-ready Java Developer  
-- Master Spring Boot & REST APIs  
-
-📌 Fun Fact: I enjoy turning logic into clean code 😄
-
----
-
-# 🌐 Socials:
-
-<p align="center">
-
-<a href="https://instagram.com/vashishtha_patel11">
-<img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/patel-vashishtha-shailesh-009809373/">
-<img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://x.com/vashishtha2005">
-<img src="https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white"/>
-</a>
-
-<a href="mailto:vashishthapatel2005@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white"/>
-</a>
-
-</p>
+\<p align="left">
+&#x20; \<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/patel-vashishtha-shailesh-009809373/](https://www.linkedin.com/in/patel-vashishtha-shailesh-009809373/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:vashishthapatel2005\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=flat-square\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://x.com/vashishtha2005](https://x.com/vashishtha2005)">
+&#x20;   \<img src="[https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white](https://img.shields.io/badge/X-000000?style=flat-square\&logo=x\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
 ---
 
-# 🚀 Tech Stack
+### Tech Stack
 
-<div align="center">
+**Languages**
 
-## 👨‍💻 Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=c,java,python,js" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,c,js](https://skillicons.dev/icons?i=java,python,c,js)" />
+\</p>
 
-## 🌐 Frontend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,tailwind" />
-</p>
+**Frontend Development**
 
-## ⚙️ Backend & Frameworks
-<p>
-  <img src="https://skillicons.dev/icons?i=spring" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,tailwind](https://skillicons.dev/icons?i=html,css,react,tailwind)" />
+\</p>
 
-## 🗄️ Databases & Cloud
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,gcp" />
-</p>
+**Backend & Development**
 
-## 📊 Data Science & Analytics
-<p>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-ffffff?style=flat-square&logo=plotly&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white"/>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SciPy-0C55A5?style=flat-square&logo=scipy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=spring,nodejs,hibernate](https://skillicons.dev/icons?i=spring,nodejs,hibernate)" /> \</p>
 
-## 🛠️ Tools & Platforms
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github" />
-  <img src="https://img.shields.io/badge/Streamlit-FE4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
-</p>
+**Databases**
 
-</div>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,postgresql](https://skillicons.dev/icons?i=mysql,mongodb,postgresql)" />
+\</p>
+
+**AI / ML & Data Analytics**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,tensorflow,sklearn](https://skillicons.dev/icons?i=python,tensorflow,sklearn)" />
+\</p>
+
+\<p>   \<img src="[https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square\&logo=powerbi\&logoColor=black)" /> \</p>
+
+**Tools & Platforms**
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,docker,vscode,idea](https://skillicons.dev/icons?i=git,github,docker,vscode,idea)" /> \</p>
 
 ---
 
-<p align="center">
-  💻 Building Projects • 🚀 Learning Daily • 🌟 Growing as a Developer
-</p>
+### GitHub Statistics
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=transparent\&hide_border=true)" height="160" />
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=transparent\&hide_border=true)" height="160" />
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>Building. Learning. Improving.\</i>
+\</p>
